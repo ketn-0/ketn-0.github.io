@@ -38,6 +38,7 @@ a {
     padding: 5px 15px;
 
     display: block;
+    font-family: sans-serif;
     color: aquamarine;
 }
 a:visited {
