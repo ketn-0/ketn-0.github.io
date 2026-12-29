@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(46, 46, 46);
+}
+
+h1 {
+    margin: 10px 25px;
+    border-style: hidden;
+    border-radius: 10px;
+    padding: 5px 15px;
+
+    font-family: sans-serif;
+    font-size: xx-large;
+    font-weight: lighter;
+    color: linen;
+}
+
+p {
+    margin: 10px 25px;
+    border-style: hidden;
+    border-radius: 10px;
+    padding: 5px 15px;
+
+    font-family: sans-serif;
+    color: peachpuff;
+}
+
+img {
+    margin: 10px 25px;
+    border-style: hidden;
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+
+a {
+    margin: 10px 25px;
+    border-style: hidden;
+    border-radius: 10px;
+    padding: 5px 15px;
+
+    display: block;
+    color: aquamarine;
+}
+a:visited {
+    color: aqua;
+}
+a:hover {
+    color: aliceblue;
+}
